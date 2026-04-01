@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { Eye, EyeOff, ArrowRight, Loader2, Atom, Calculator, FlaskConical } from 'lucide-react'
 import HeroIcon from '../assets/images/hero.svg'
+import { BookOpen, Eye, EyeOff, ArrowRight, ArrowLeft, Loader2, Atom, Calculator, FlaskConical } from 'lucide-react'
 
 export default function Login() {
   const [show, setShow] = useState(false)
@@ -15,7 +16,7 @@ export default function Login() {
     setLoading(true)
     await new Promise(r => setTimeout(r, 1200))
     setLoading(false)
-    navigate('/dashboard')
+    // navigate('/dashboard')
   }
 
   return (
@@ -92,7 +93,12 @@ export default function Login() {
       </div>
 
       {/* Right panel – form */}
-      <div className="flex-1 flex items-center justify-center p-6 sm:p-10 bg-slate-50">
+      <div className="flex-1 flex items-center justify-center p-6 sm:p-10 bg-slate-50 relative">
+        {/* Back button (top-left) */}
+        <button onClick={() => navigate('/')} aria-label="Back to landing"
+          className="absolute left-6 top-6 w-10 h-10 rounded-lg bg-white/80 backdrop-blur-sm shadow hover:bg-white flex items-center justify-center text-brand-700">
+          <ArrowLeft className="w-5 h-5" />
+        </button>
         <div className="w-full max-w-md">
           {/* Mobile logo */}
           <div className="flex lg:hidden items-center gap-2 mb-8">

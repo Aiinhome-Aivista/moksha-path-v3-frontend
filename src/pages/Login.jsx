@@ -1,8 +1,7 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { Eye, EyeOff, ArrowRight, Loader2, Atom, Calculator, FlaskConical } from 'lucide-react'
+import { Eye, EyeOff, ArrowRight, ArrowLeft, Loader2, Atom, Calculator, FlaskConical } from 'lucide-react'
 import HeroIcon from '../assets/images/hero.svg'
-import { BookOpen, Eye, EyeOff, ArrowRight, ArrowLeft, Loader2, Atom, Calculator, FlaskConical } from 'lucide-react'
 
 export default function Login() {
   const [show, setShow] = useState(false)

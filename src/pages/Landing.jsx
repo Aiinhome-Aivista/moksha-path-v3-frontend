@@ -134,7 +134,7 @@ function Hero() {
               </div>
 
               {/* Top left mini card */}
-              {/* <div className="absolute top-4 left-0 w-48 glass rounded-2xl p-4 animate-float" style={{animationDelay:'2s'}}>
+              <div className="absolute top-4 left-0 w-48 glass rounded-2xl p-4 animate-float" style={{animationDelay:'2s'}}>
                 <div className="flex items-center gap-2 mb-2">
                   <BarChart3 className="w-4 h-4 text-ember-400" />
                   <span className="text-white text-xs font-medium">Score Trend</span>
@@ -144,7 +144,7 @@ function Hero() {
                     <div key={i} className="flex-1 rounded-sm bg-ember-500/60" style={{height:`${h}%`}} />
                   ))}
                 </div>
-              </div> */}
+              </div>
 
               {/* Bottom right card */}
               <div className="absolute bottom-8 right-0 w-52 glass rounded-2xl p-4 animate-float" style={{animationDelay:'1s'}}>

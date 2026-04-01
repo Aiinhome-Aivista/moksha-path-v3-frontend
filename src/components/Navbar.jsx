@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
-import { BookOpen, Menu, X } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import { Menu, X } from 'lucide-react'
+import HeroIcon from '../assets/images/hero.svg'
 
 // Define the navigation items and their corresponding section IDs
 const navItems = [
@@ -16,7 +17,6 @@ const navItems = [
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
-  const navigate = useNavigate()
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20)
@@ -36,6 +36,12 @@ export default function Navbar() {
     }
   };
 
+  const handleLogoClick = (e) => {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    setOpen(false);
+  };
+
   return (
     <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
       scrolled ? 'bg-white/90 backdrop-blur-md shadow-lg shadow-brand-800/5' : 'bg-transparent'
@@ -43,14 +49,14 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-2 group flex-shrink-0">
-            <div className="w-8 h-8 rounded-lg gradient-card flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
-              <BookOpen className="w-4 h-4 text-white" />
+          <a href="/" onClick={handleLogoClick} className="flex items-center gap-2 group flex-shrink-0 cursor-pointer">
+            <div className="w-8 h-8 rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform">
+              <img src={HeroIcon} alt="MokshPath Logo" className="w-8 h-8" />
             </div>
             <span className={`font-display font-bold text-xl ${scrolled ? 'text-brand-800' : 'text-white'}`}>
               Moksh<span className="text-ember-500">Path</span>
             </span>
-          </Link>
+          </a>
 
           {/* Desktop links */}
           <div className="hidden md:flex items-center gap-4 lg:gap-6">

@@ -1,5 +1,6 @@
-import { BookOpen, Twitter, Linkedin, Github, Youtube, Mail } from 'lucide-react'
+import { Twitter, Linkedin, Github, Youtube, Mail } from 'lucide-react'
 import { Link } from 'react-router-dom'
+import HeroIcon from '../assets/images/hero.svg'
 
 export default function Footer() {
   return (
@@ -16,8 +17,8 @@ export default function Footer() {
           {/* Brand */}
           <div className="md:col-span-1">
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-9 h-9 rounded-xl gradient-card flex items-center justify-center">
-                <BookOpen className="w-5 h-5 text-white" />
+              <div className="w-9 h-9 rounded-xl flex items-center justify-center">
+                <img src={HeroIcon} alt="MokshPath Logo" className="w-8 h-8" />
               </div>
               <span className="font-display font-bold text-xl">
                 Moksh<span className="text-ember-400">Path</span>

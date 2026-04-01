@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { BookOpen, Eye, EyeOff, ArrowRight, Loader2, Atom, Calculator, FlaskConical } from 'lucide-react'
+import { Eye, EyeOff, ArrowRight, Loader2, Atom, Calculator, FlaskConical } from 'lucide-react'
+import HeroIcon from '../assets/images/hero.svg'
 
 export default function Login() {
   const [show, setShow] = useState(false)
@@ -48,8 +49,8 @@ export default function Login() {
 
         {/* Logo */}
         <div className="relative z-10 flex items-center gap-2">
-          <div className="w-9 h-9 rounded-xl gradient-card flex items-center justify-center shadow-md">
-            <BookOpen className="w-5 h-5 text-white" />
+          <div className="w-9 h-9 rounded-xl flex items-center justify-center">
+            <img src={HeroIcon} alt="MokshPath Logo" className="w-8 h-8" />
           </div>
           <span className="font-display font-bold text-xl text-white">
             Moksh<span className="text-ember-400">Path</span>
@@ -95,8 +96,8 @@ export default function Login() {
         <div className="w-full max-w-md">
           {/* Mobile logo */}
           <div className="flex lg:hidden items-center gap-2 mb-8">
-            <div className="w-8 h-8 rounded-lg gradient-card flex items-center justify-center">
-              <BookOpen className="w-4 h-4 text-white" />
+            <div className="w-8 h-8 rounded-lg flex items-center justify-center">
+              <img src={HeroIcon} alt="MokshPath Logo" className="w-6 h-6" />
             </div>
             <span className="font-display font-bold text-xl text-brand-800">
               Moksh<span className="text-ember-500">Path</span>
